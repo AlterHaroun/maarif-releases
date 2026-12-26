@@ -1,0 +1,38 @@
+{
+  "name": "Maarif Releases",
+  "identifier": "com.alterharoun.maarif.source",
+  "subtitle": "تحديثات تطبيق معارف الرسمية",
+  "description": "المصدر الرسمي لتثبيت وتحديث تطبيق معارف عبر SideStore.",
+  "tintColor": "#092324",
+  "apps": [
+    {
+      "name": "معارف",
+      "bundleIdentifier": "com.alterharoun.maarif",
+      "developerName": "AlterHaroun",
+      "subtitle": "مسابقات المعرفة والفصاحة العربية",
+      "localizedDescription": "تطبيق مسابقات معرفية عامة باللغة العربية الفصحى مع فواصل ثقافية ولعب جماعي محلي وعبر الإنترنت.",
+      "iconURL": "https://raw.githubusercontent.com/AlterHaroun/maarif-releases/main/icon.png",
+      "tintColor": "#092324",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "3",
+          "date": "2026-12-26T16:20:08.203Z",
+          "localizedDescription": "الإصدار الأول من تطبيق معارف",
+          "downloadURL": "https://github.com/AlterHaroun/maarif-releases/releases/download/v1.0.0/Maarif-v1.0.0.ipa",
+          "size": 15600255,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "يتيح هذا الإذن إنشاء غرف اللعب الجماعي واكتشاف اللاعبين على شبكة Wi-Fi المحلية."
+        }
+      }
+    }
+  ],
+  "news": [],
+  "iconURL": "https://raw.githubusercontent.com/AlterHaroun/maarif-releases/main/icon.png"
+}
